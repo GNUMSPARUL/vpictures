@@ -1,3 +1,4 @@
+
 const videos = [
   {
     title: "Navya Function",
@@ -10,9 +11,8 @@ const videos = [
     driveLink: "https://drive.google.com/drive/folders/1QjQXrk9g9Zu4l7d-WCLyTo88AIqyusgv?usp=drive_link"
   },
   {
-     title: "VRUSHAKARMA",
+    title: "VRUSHAKARMA",
     thumbnail: "thumbnails/vrushakarma.jpg",
     driveLink: "https://drive.google.com/file/d/17BDk4Y5cP9YAoJC6xp4FSN5QPMDDySmJ/view?usp=drive_link"
+  }
 ];
-
-
